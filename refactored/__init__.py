@@ -44,6 +44,36 @@ from refactored.heterogeneous_edge_distiller import (
     HeterogeneousEdgeDistiller,
 )
 
+from refactored.weather_webhook import (
+    WeatherWebhookManager,
+    WeatherForecast,
+    ForecastHour,
+    SensitivityAdjustment,
+    WeatherDataSource,
+    WeatherAlertLevel,
+    MockChangchunWeatherProvider,
+)
+
+from refactored.relationship_analyzer import (
+    RelationshipAnalyzer,
+    DeviceTopology,
+    DeviceNode,
+    CausalRelationship,
+    TopologyRule,
+    RelationshipType,
+    DeviceRole,
+    LightweightGrangerTester,
+    CrossCorrelationAnalyzer,
+    PatternDetector,
+    generate_micropython_topology_rules,
+)
+
+from refactored.regional_edge_coordinator import (
+    RegionalConfig,
+    RegionalAnalysisResult,
+    RegionalEdgeCoordinator,
+)
+
 __all__ = [
     "TimeDomainFeatures",
     "FrequencyDomainFeatures",
@@ -79,6 +109,27 @@ __all__ = [
     "DistilledModel",
     "EdgeDeploymentPackage",
     "HeterogeneousEdgeDistiller",
+    "WeatherWebhookManager",
+    "WeatherForecast",
+    "ForecastHour",
+    "SensitivityAdjustment",
+    "WeatherDataSource",
+    "WeatherAlertLevel",
+    "MockChangchunWeatherProvider",
+    "RelationshipAnalyzer",
+    "DeviceTopology",
+    "DeviceNode",
+    "CausalRelationship",
+    "TopologyRule",
+    "RelationshipType",
+    "DeviceRole",
+    "LightweightGrangerTester",
+    "CrossCorrelationAnalyzer",
+    "PatternDetector",
+    "generate_micropython_topology_rules",
+    "RegionalConfig",
+    "RegionalAnalysisResult",
+    "RegionalEdgeCoordinator",
 ]
 
-__version__ = "2.0.0"
+__version__ = "3.0.0"
