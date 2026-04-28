@@ -1,0 +1,77 @@
+# 智能能耗预警系统配置文件
+
+# 数据配置
+data:
+  # CSV文件路径
+  csv_path: "data/energy_data.csv"
+  # 时间戳字段名
+  timestamp_col: "timestamp"
+  # 设备ID字段名
+  device_col: "device_id"
+  # 功率字段名
+  power_col: "power"
+  # 时间格式（如：%Y-%m-%d %H:%M:%S）
+  time_format: "%Y-%m-%d %H:%M:%S"
+  # 数据流读取间隔（秒）
+  stream_interval: 5
+
+# 异常检测配置
+anomaly_detection:
+  # 默认检测算法: zscore, moving_average, isolation_forest
+  default_method: "zscore"
+  
+  # Z-score 配置
+  zscore:
+    # Z-score 阈值
+    threshold: 3.0
+    # 是否使用滚动窗口
+    rolling: true
+    # 滚动窗口大小
+    window_size: 50
+  
+  # 移动平均配置
+  moving_average:
+    # 窗口大小
+    window_size: 20
+    # 标准差倍数
+    std_multiplier: 2.0
+    # 最小数据点数
+    min_periods: 5
+  
+  # Isolation Forest 配置
+  isolation_forest:
+    # 污染比例（异常比例）
+    contamination: 0.05
+    # 树的数量
+    n_estimators: 100
+    # 最大样本数
+    max_samples: "auto"
+
+# 预警配置
+alert:
+  # 控制台日志
+  console:
+    enabled: true
+    # 日志级别: DEBUG, INFO, WARNING, ERROR, CRITICAL
+    log_level: "INFO"
+    # 日志格式
+    log_format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+  # 邮件通知
+  email:
+    enabled: false
+    # SMTP 服务器
+    smtp_server: "smtp.example.com"
+    # SMTP 端口
+    smtp_port: 587
+    # 发件人
+    sender: "alert@example.com"
+    # 收件人列表
+    recipients:
+      - "admin@example.com"
+    # 发件人密码（应用专用密码）
+    password: "your_password"
+    # 是否使用 TLS
+    use_tls: true
+    # 邮件主题
+    subject: "[能耗预警] 检测到异常能耗模式"
