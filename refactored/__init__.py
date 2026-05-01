@@ -120,6 +120,16 @@ from refactored.dynamic_threshold_engine import (
     DynamicThresholdEngine,
 )
 
+from refactored.fuzzy_environmental_model import (
+    EnvironmentDimension,
+    FuzzyMembershipType,
+    FuzzyMembershipFunction,
+    EnvironmentalStressVector,
+    CompositeEnvironmentalStressIndex,
+    CHANGCHUN_FUZZY_CONFIG,
+    ChangchunFuzzyEnvironmentalModel,
+)
+
 __all__ = [
     "TimeDomainFeatures",
     "FrequencyDomainFeatures",
@@ -210,6 +220,13 @@ __all__ = [
     "CHANGCHUN_DEVICE_THERMAL_INERTIA_CONFIGS",
     "ChangchunEnvironmentalModel",
     "DynamicThresholdEngine",
+    "EnvironmentDimension",
+    "FuzzyMembershipType",
+    "FuzzyMembershipFunction",
+    "EnvironmentalStressVector",
+    "CompositeEnvironmentalStressIndex",
+    "CHANGCHUN_FUZZY_CONFIG",
+    "ChangchunFuzzyEnvironmentalModel",
 ]
 
-__version__ = "4.1.0"
+__version__ = "4.2.0"
