@@ -109,6 +109,17 @@ from refactored.federated_learning import (
     RegionalFederatedCoordinator,
 )
 
+from refactored.dynamic_threshold_engine import (
+    EnvironmentalEventType,
+    DeviceThermalInertiaType,
+    EnvironmentalCovariates,
+    DeviceThermalInertiaConfig,
+    PredictionInterval,
+    CHANGCHUN_DEVICE_THERMAL_INERTIA_CONFIGS,
+    ChangchunEnvironmentalModel,
+    DynamicThresholdEngine,
+)
+
 __all__ = [
     "TimeDomainFeatures",
     "FrequencyDomainFeatures",
@@ -191,6 +202,14 @@ __all__ = [
     "FederatedPlantClient",
     "FederatedParameterServer",
     "RegionalFederatedCoordinator",
+    "EnvironmentalEventType",
+    "DeviceThermalInertiaType",
+    "EnvironmentalCovariates",
+    "DeviceThermalInertiaConfig",
+    "PredictionInterval",
+    "CHANGCHUN_DEVICE_THERMAL_INERTIA_CONFIGS",
+    "ChangchunEnvironmentalModel",
+    "DynamicThresholdEngine",
 ]
 
-__version__ = "4.0.0"
+__version__ = "4.1.0"
