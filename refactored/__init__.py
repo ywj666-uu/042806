@@ -74,6 +74,41 @@ from refactored.regional_edge_coordinator import (
     RegionalEdgeCoordinator,
 )
 
+from refactored.lightweight_pinn import (
+    PINNConfig,
+    PhysicsEquations,
+    PINNPrediction,
+    PhysicsInformedNeuralNetwork,
+    ChangchunPINNManager,
+)
+
+from refactored.shadow_mode import (
+    ShadowModeState,
+    AlertSeverity,
+    ValidationResult,
+    VirtualDeviceState,
+    ShadowAlert,
+    ShadowRule,
+    ShadowRuleEngine,
+    PhysicalValidator,
+    TopologicalContextualizer,
+    ShadowModeManager,
+)
+
+from refactored.federated_learning import (
+    FederatedRole,
+    PrivacyBudget,
+    PlantType,
+    PlantProfile,
+    LocalTopologyFeatures,
+    GlobalModelUpdate,
+    DifferentialPrivacyMechanism,
+    FederatedAveraging,
+    FederatedPlantClient,
+    FederatedParameterServer,
+    RegionalFederatedCoordinator,
+)
+
 __all__ = [
     "TimeDomainFeatures",
     "FrequencyDomainFeatures",
@@ -130,6 +165,32 @@ __all__ = [
     "RegionalConfig",
     "RegionalAnalysisResult",
     "RegionalEdgeCoordinator",
+    "PINNConfig",
+    "PhysicsEquations",
+    "PINNPrediction",
+    "PhysicsInformedNeuralNetwork",
+    "ChangchunPINNManager",
+    "ShadowModeState",
+    "AlertSeverity",
+    "ValidationResult",
+    "VirtualDeviceState",
+    "ShadowAlert",
+    "ShadowRule",
+    "ShadowRuleEngine",
+    "PhysicalValidator",
+    "TopologicalContextualizer",
+    "ShadowModeManager",
+    "FederatedRole",
+    "PrivacyBudget",
+    "PlantType",
+    "PlantProfile",
+    "LocalTopologyFeatures",
+    "GlobalModelUpdate",
+    "DifferentialPrivacyMechanism",
+    "FederatedAveraging",
+    "FederatedPlantClient",
+    "FederatedParameterServer",
+    "RegionalFederatedCoordinator",
 ]
 
-__version__ = "3.0.0"
+__version__ = "4.0.0"
